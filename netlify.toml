@@ -29,3 +29,9 @@
   for = "/assets/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+
+# Browser protections (added by the site-security skill; only the ones this site was missing).
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(self), browsing-topics=()"
