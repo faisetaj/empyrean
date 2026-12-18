@@ -271,7 +271,10 @@ export default function Home() {
       </Section>
 
       {/* ── Gallery preview ──────────────────────────────────────
-          Editorial grid: one tall plate anchoring three smaller ones. */}
+          Editorial grid: one tall plate anchoring three smaller ones.
+          From md up the two rows have a fixed height and every photo fills
+          its cell. Left to size itself, a portrait photo in the tall plate
+          stretched both rows and left gaps under the smaller ones. */}
       <Section className="!py-16 sm:!py-24">
         <div className="grid items-end gap-6 md:grid-cols-12">
           <SectionHeading
@@ -294,7 +297,7 @@ export default function Home() {
           </Reveal>
         </div>
 
-        <div className="mt-10 grid grid-cols-2 gap-3 sm:gap-4 md:mt-14 md:grid-cols-4 md:grid-rows-2">
+        <div className="mt-10 grid grid-cols-2 gap-3 sm:gap-4 md:mt-14 md:grid-cols-4 md:grid-rows-[11rem_11rem] lg:grid-rows-[13rem_13rem]">
           {gallery.images.slice(0, 4).map((img, i) => (
             <Reveal
               key={img.src}
@@ -312,11 +315,7 @@ export default function Home() {
                 <img
                   src={img.src}
                   alt={img.alt}
-                  className={`w-full object-cover transition-transform duration-[900ms] ease-out group-hover:scale-105 ${
-                    i === 0
-                      ? 'aspect-square md:h-full md:aspect-auto'
-                      : 'aspect-square md:h-44 lg:h-52'
-                  }`}
+                  className="aspect-square w-full object-cover transition-transform duration-[900ms] ease-out group-hover:scale-105 md:aspect-auto md:h-full"
                   loading="lazy"
                 />
               </Link>

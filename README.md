@@ -77,7 +77,7 @@ To add more editors later, repeat step 5. To reset a password, she uses the
 
 ### Pointing the GoDaddy domain at it
 
-Domain is registered with GoDaddy (customer #701300221). In Netlify: Domain
+Domain is registered with GoDaddy. In Netlify: Domain
 management → Add a domain. Netlify will show the DNS records to create in
 GoDaddy — either the four `A` records for the apex plus a `CNAME` for `www`,
 or switch the nameservers to Netlify's for simpler management. HTTPS is issued
